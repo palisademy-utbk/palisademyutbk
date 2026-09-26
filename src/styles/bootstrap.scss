@@ -1,0 +1,122 @@
+// ============================================================================
+// PALISADEMY — Bootstrap 5 dengan brand override
+// Styling HANYA Bootstrap 5 + CSS custom. TANPA Tailwind (Bagian 0 poin 1).
+// ============================================================================
+
+// --- Brand palette (Bagian 3) ------------------------------------------------
+$primary:        #6C4BF4; // Primary Purple
+$dark-purple:    #4C2FD9; // Dark Purple
+$soft-purple:    #F1EDFF; // Soft Purple
+$blue-accent:    #4F8CFF; // Blue Accent
+
+$body-color:     #17152A; // Dark Text
+$secondary-color:#6B6B7A; // Secondary Text
+$body-bg:        #FFFFFF;
+$soft-bg:        #F8F7FC; // Soft Background
+$border-soft:    #E8E5F0; // Border
+
+// --- Bootstrap overrides ----------------------------------------------------
+$body-secondary-color: $secondary-color;
+$body-tertiary-bg:     $soft-bg;
+$border-color:         $border-soft;
+
+$font-family-sans-serif:
+  var(--font-inter),
+  system-ui,
+  -apple-system,
+  "Segoe UI",
+  Roboto,
+  "Helvetica Neue",
+  Arial,
+  sans-serif;
+
+$border-radius:    0.75rem;  // 12px
+$border-radius-sm: 0.5rem;   // 8px
+$border-radius-lg: 1rem;     // 16px
+$border-radius-xl: 1.25rem;  // 20px
+
+$btn-border-radius:    0.75rem;
+$btn-border-radius-sm: 0.625rem;
+$btn-border-radius-lg: 0.875rem;
+$btn-font-weight:      600;
+$btn-padding-y:        0.625rem;
+$btn-padding-x:        1.25rem;
+
+$card-border-radius: 1rem;
+$card-border-color:  $border-soft;
+$card-cap-bg:        transparent;
+
+$input-border-radius: 0.75rem;
+$input-border-color:  $border-soft;
+$input-padding-y:     0.6875rem;
+$input-focus-border-color: $primary;
+$input-focus-box-shadow:   0 0 0 0.25rem rgba(108, 75, 244, 0.14);
+
+$form-label-font-weight: 600;
+$form-label-font-size:   0.875rem;
+$form-label-color:       $body-color;
+
+$navbar-light-color:        rgba(23, 21, 42, 0.72);
+$navbar-light-hover-color:  $primary;
+$navbar-light-active-color: $primary;
+
+$link-color:       $primary;
+$link-hover-color: $dark-purple;
+
+$box-shadow-sm: 0 1px 2px rgba(23, 21, 42, 0.05);
+$box-shadow:    0 6px 24px rgba(23, 21, 42, 0.07);
+$box-shadow-lg: 0 18px 48px rgba(76, 47, 217, 0.14);
+
+$progress-height:       0.625rem;
+$progress-border-radius: 999px;
+$progress-bg:          #EEEAFB;
+
+$dropdown-border-radius: 1rem;
+$dropdown-border-color:  $border-soft;
+$dropdown-box-shadow:    $box-shadow-lg;
+$dropdown-item-padding-y: 0.55rem;
+$dropdown-link-hover-bg:  $soft-purple;
+$dropdown-link-hover-color: $dark-purple;
+
+$badge-border-radius: 999px;
+$badge-font-weight:   600;
+
+// --- Import Bootstrap (hanya bagian yang dipakai agar bundle ramping) --------
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/images";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/tables";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/transitions";
+@import "bootstrap/scss/dropdown";
+@import "bootstrap/scss/button-group";
+@import "bootstrap/scss/nav";
+@import "bootstrap/scss/navbar";
+@import "bootstrap/scss/card";
+@import "bootstrap/scss/accordion";
+@import "bootstrap/scss/breadcrumb";
+@import "bootstrap/scss/pagination";
+@import "bootstrap/scss/badge";
+@import "bootstrap/scss/alert";
+@import "bootstrap/scss/progress";
+@import "bootstrap/scss/list-group";
+@import "bootstrap/scss/close";
+@import "bootstrap/scss/toasts";
+@import "bootstrap/scss/modal";
+@import "bootstrap/scss/tooltip";
+@import "bootstrap/scss/popover";
+@import "bootstrap/scss/spinners";
+@import "bootstrap/scss/offcanvas";
+@import "bootstrap/scss/placeholders";
+@import "bootstrap/scss/helpers";
+@import "bootstrap/scss/utilities/api";

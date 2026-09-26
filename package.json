@@ -1,0 +1,29 @@
+{
+  "name": "palisademy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Palisademy — Platform Latihan & Persiapan SNBT (Next.js + Supabase + Freemium via Lynk.id)",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.7.0",
+    "@supabase/supabase-js": "^2.58.0",
+    "bootstrap": "^5.3.8",
+    "lucide-react": "^0.545.0",
+    "next": "^15.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "sass": "^1.89.0",
+    "typescript": "^5.8.3"
+  }
+}

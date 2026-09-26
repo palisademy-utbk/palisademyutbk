@@ -60,7 +60,7 @@ export function HistoryList({ items }: { items: HistoryItem[] }) {
                   </p>
                 </div>
 
-                <div className="d-flex align-items-center gap-4 flex-shrink-0">
+                <div className="d-flex align-items-center gap-3 gap-md-4 flex-wrap flex-shrink-0">
                   <div className="text-end">
                     <p className="small text-muted-pal mb-0">Skor</p>
                     <p className="fw-bold pal-tabular mb-0" style={{ fontSize: "1.0625rem" }}>

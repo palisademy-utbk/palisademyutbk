@@ -54,7 +54,7 @@ export function PageHeader({
             <p className="pal-section-subtitle mb-0">{description}</p>
           ) : null}
         </div>
-        {actions ? <div className="d-flex flex-wrap gap-2">{actions}</div> : null}
+        {actions ? <div className="pal-page-header-actions d-flex flex-wrap gap-2">{actions}</div> : null}
       </div>
     </header>
   );

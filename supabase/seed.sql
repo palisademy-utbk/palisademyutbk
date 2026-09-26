@@ -679,14 +679,14 @@ on conflict (slug) do nothing;
 --     Jalankan query ini setelah seed untuk memastikan data lengkap.
 -- ----------------------------------------------------------------------------
 -- select 'categories'    as objek, count(*) from public.categories
--- union all select 'materials',          count(*) from public.materials
--- union all select 'material_sections',  count(*) from public.material_sections
--- union all select 'questions',          count(*) from public.questions
--- union all select 'question_tags',      count(*) from public.question_tags
--- union all select 'tag_relations',      count(*) from public.question_tag_relations
--- union all select 'packages',           count(*) from public.packages
--- union all select 'package_questions',  count(*) from public.package_questions
--- union all select 'simulations',        count(*) from public.simulations
--- union all select 'simulation_questions', count(*) from public.simulation_questions
--- union all select 'subscription_plans', count(*) from public.subscription_plans
--- union all select 'achievements',       count(*) from public.achievements;
+union all select 'materials',          count(*) from public.materials
+ union all select 'material_sections',  count(*) from public.material_sections
+ union all select 'questions',          count(*) from public.questions
+ union all select 'question_tags',      count(*) from public.question_tags
+ union all select 'tag_relations',      count(*) from public.question_tag_relations
+ union all select 'packages',           count(*) from public.packages
+ union all select 'package_questions',  count(*) from public.package_questions
+ union all select 'simulations',        count(*) from public.simulations
+ union all select 'simulation_questions', count(*) from public.simulation_questions
+ union all select 'subscription_plans', count(*) from public.subscription_plans
+ union all select 'achievements',       count(*) from public.achievements;

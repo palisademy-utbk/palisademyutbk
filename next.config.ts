@@ -1,3 +1,4 @@
+// @ts-ignore-next-line - Next is a project dependency; editor may report this before install or in a partial workspace.
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {

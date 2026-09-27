@@ -306,7 +306,7 @@ export function MaterialReader({
             </p>
               <button
                 type="button"
-                className="pal-sticky-mobile-cta d-lg-none btn btn-pal flex-shrink-0"
+                className="m-5 item-center  btn btn-pal flex-shrink-0"
                 onClick={handleMarkComplete}
                 disabled={status === "COMPLETED" || saving}
               >

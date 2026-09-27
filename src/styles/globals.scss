@@ -254,6 +254,17 @@ a {
     transform var(--pal-duration) var(--pal-ease),
     box-shadow var(--pal-duration) var(--pal-ease),
     border-color var(--pal-duration) var(--pal-ease);
+  /* JANGAN height:100% secara global! Kartu yang berada DI BELAKANG konten lain
+     dalam kolom yang sama (kartu aksi materi, kartu soal attempt) akan
+     mewarisi tinggi penuh kolom flex yang teregang → kartu meluber keluar
+     main, menimpa/tembus footer, dan dokumen jadi jauh lebih panjang dari
+     kontennya (bug "tombol di bawah footer" di banyak halaman).
+     Tinggi seragam hanya dibutuhkan grid kartu → lihat :only-child bawah. */
+  height: auto;
+}
+
+/* Grid kartu (satu kartu per kolom): samakan tinggi dengan kolom teregang. */
+.pal-card:only-child {
   height: 100%;
 }
 

@@ -304,16 +304,16 @@ export function MaterialReader({
                   ? "Progress tersimpan ✓"
                   : "Progress disimpan otomatis saat kamu membaca."}
             </p>
+              <button
+                type="button"
+                className="pal-sticky-mobile-cta d-lg-none btn btn-pal flex-shrink-0"
+                onClick={handleMarkComplete}
+                disabled={status === "COMPLETED" || saving}
+              >
+                <CheckCircle2 size={16} aria-hidden="true" />
+                {status === "COMPLETED" ? "Selesai" : "Tandai Selesai"}
+              </button>
           </div>
-          <button
-            type="button"
-            className="btn btn-pal flex-shrink-0"
-            onClick={handleMarkComplete}
-            disabled={status === "COMPLETED" || saving}
-          >
-            <CheckCircle2 size={16} aria-hidden="true" />
-            {status === "COMPLETED" ? "Selesai" : "Tandai Selesai"}
-          </button>
         </div>
       </div>
     </div>

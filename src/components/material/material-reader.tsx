@@ -140,6 +140,7 @@ export function MaterialReader({
   }));
 
   return (
+    <>
     <div className="row g-4 g-lg-5">
       {/* TOC — desktop */}
       <aside className="col-12 col-lg-3 d-none d-lg-block">
@@ -304,18 +305,42 @@ export function MaterialReader({
                   ? "Progress tersimpan ✓"
                   : "Progress disimpan otomatis saat kamu membaca."}
             </p>
-              <button
-                type="button"
-                className="m-5 item-center  btn btn-pal flex-shrink-0"
-                onClick={handleMarkComplete}
-                disabled={status === "COMPLETED" || saving}
-              >
-                <CheckCircle2 size={16} aria-hidden="true" />
-                {status === "COMPLETED" ? "Selesai" : "Tandai Selesai"}
-              </button>
           </div>
+          <button
+            type="button"
+            className="btn btn-pal flex-shrink-0"
+            onClick={handleMarkComplete}
+            disabled={status === "COMPLETED" || saving}
+          >
+            <CheckCircle2 size={16} aria-hidden="true" />
+            {status === "COMPLETED" ? "Selesai" : "Tandai Selesai"}
+          </button>
         </div>
       </div>
     </div>
+
+      {/* Action bar sticky (mobile/tablet): tombol Tandai Selesai selalu di dalam
+          jangkauan dan tidak pernah "terkubur" di bawah konten/footer. */}
+      <div className="pal-sticky-mobile-cta d-lg-none">
+        <div className="d-flex align-items-center gap-3">
+          <p className="fw-bold small mb-0 flex-grow-1">
+            {saving
+              ? "Menyimpan progress..."
+              : status === "COMPLETED"
+                ? "Materi selesai 🎉"
+                : `Progress ${progress}%`}
+          </p>
+          <button
+            type="button"
+            className="btn btn-pal btn-sm flex-shrink-0"
+            onClick={handleMarkComplete}
+            disabled={status === "COMPLETED" || saving}
+          >
+            <CheckCircle2 size={14} aria-hidden="true" />
+            {status === "COMPLETED" ? "Selesai" : "Tandai Selesai"}
+          </button>
+        </div>
+      </div>
+    </>
   );
 }
